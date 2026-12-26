@@ -1,0 +1,1 @@
+import {openDB,resolveDatabaseUrl} from './db.mjs';let db=await openDB({production:resolveDatabaseUrl()!==undefined});try{await db.migrate();console.log('Dedicated Omiggy schema initialized:',db.kind)}finally{await db.close()}

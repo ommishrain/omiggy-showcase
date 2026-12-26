@@ -1,2 +1,3 @@
-# omiggy-showcase
-Omiggy food-ordering portfolio showcase. Sanitized source; no live payments or private data.
+# Omiggy public showcase
+History-free portfolio snapshot: no production credentials, payment QR, original embedded images, private records or operational documentation. Fictional sample food ordering interface. Payment intake disabled. Not suitable for real orders or payments. Original private deployment untouched.
+Use Node.js, npm install, and npm start (see package.json). Database modules illustrate backend architecture. Use only a separate test database and your own secrets. Never connect to production. Original payment tests omitted because payment is disabled. No software license granted by this snapshot; copyright remains with owner.

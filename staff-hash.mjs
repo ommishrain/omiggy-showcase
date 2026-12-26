@@ -1,0 +1,1 @@
+import {hashPassword} from './auth.mjs';let password=process.env.OMIGGY_NEW_STAFF_PASSWORD;if(typeof password!=='string'||password.length<16||password.length>200)throw Error('Use OMIGGY_NEW_STAFF_PASSWORD (16–200 characters). Never reuse a password.');console.log(await hashPassword(password))
